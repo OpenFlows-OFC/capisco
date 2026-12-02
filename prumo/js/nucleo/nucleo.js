@@ -35,7 +35,6 @@ export const NAO_TEM = [
   { item: 'Baús e sorteio', motivo: 'Tudo o que você ganha é avisado antes. Nada é sorteado, para o app não prender você pela surpresa.' },
   { item: 'Energia e vidas', motivo: 'Errar não custa nada além do que a regra escrita diz.' },
   { item: 'Moeda', motivo: 'Não há moeda para juntar: o que vale é saber a matéria.' },
-  { item: 'Apostas', motivo: 'Nada no Prumo depende de sorte.' },
   { item: 'Coleta de dados', motivo: 'Nenhum dado seu sai deste aparelho. A cópia e a planilha só saem quando você pede.' },
   { item: 'Notificações para você voltar', motivo: 'O Prumo não manda notificação; o lembrete é um alarme que você mesmo cria.' },
 ];
